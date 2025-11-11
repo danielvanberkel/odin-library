@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Library</title>
+</head>
+<body>
+    <header>
+        <h1>Library</h1>
+        <button aria-label="Add Book" class="add-book">+ Add Book</button>
+    </header>
+    <main>
+        <div id="container">
+        </div>
+        <dialog>
+            <div class="top-bar">
+                <p><strong>Add Book</strong></p>
+                <button class="close" aria-label="close">X</button>
+            </div>
+            <form action="">
+                <div class="form-field">
+                    <label for="title">Title:</label>
+                    <input type="text" name="title" id="title">
+                </div>
+                <div class="form-field">
+                    <label for="author">Author:</label>
+                    <input type="text" name="author" id="author">
+                </div>
+                <div class="form-field">
+                    <label for="pages">Number of pages:</label>
+                    <input type="number" name="pages" id="pages">
+                </div>
+                <div class="form-field check">
+                    <label for="read">Already read?</label>
+                    <input type="checkbox" name="read" id="read">
+                </div>
+                <button type="submit">Add</button>
+            </form>
+        </dialog>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,30 +1,26 @@
 // @ts-check
 
+class Book {
+    constructor(title, author, pages, read) {
+        this.id = crypto.randomUUID()
+        this.title = title;
+        this.author = author;
+        this.pages = pages;
+        this.read = read;
+    }
+
+    readStatus() {
+        return this.read ? 'Completed' : 'Not yet read';
+    }
+
+    toggleRead() {
+        this.read === true ? this.read = false : this.read = true;
+    }
+}
 
 let book1 = new Book("Test 1", "Hello", 379, true);
 let book2 = new Book("Test 2", "Hello", 379, true);
-
 let myLibrary = [book1, book2];
-
-function Book(title, author, pages, read) {
-  if (!new.target) {
-    throw Error("You must use the 'new' operator to call the constructor");
-  }
-
-  this.id = crypto.randomUUID()
-  this.title = title;
-  this.author = author;
-  this.pages = pages;
-  this.read = read;
-}
-
-Book.prototype.readStatus = function() {
-    return this.read ? 'Completed' : 'Not yet read';
-};
-
-Book.prototype.toggleRead = function() {
-    this.read === true ? this.read = false : this.read = true;
-};
 
 function addBookToLibrary(title, author, pages, read) {
     let book = new Book(title, author, pages, read);
